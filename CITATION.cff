@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or skill collection, please cite it using this metadata."
+title: "Claude Shorts Skills — 3D & Minecraft Vertical Video Engine"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: Formuli
+    given-names: Abdullah
+    email: authrainmedia@gmail.com
+repository-code: "https://github.com/authrain-cloud-abdullahformuli/claude-shorts-skills"
+license: MIT
+date-released: 2026-12-11
